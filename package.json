@@ -1,0 +1,13 @@
+{
+  "name": "fb-downloader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Facebook video downloader powered by yt-dlp and FFmpeg",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
